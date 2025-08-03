@@ -1,0 +1,57 @@
+body {
+  background: #4B00E0;
+  font-family: sans-serif;
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  width: 400px;
+}
+.new-task {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+.new-task input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-bottom: 2px solid gray;
+}
+.new-task button {
+  background-color: #4B00E0;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.task {
+  background: white;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.1);
+}
+.task button {
+  border: none;
+  padding: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.edit {
+  background-color: #4B00E0;
+  color: white;
+}
+.delete {
+  background-color: #4B00E0;
+  color: white;
+}
